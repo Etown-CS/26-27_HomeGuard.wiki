@@ -1,5 +1,3 @@
-# Requirements
-
 ## Required
 **Core functionality / Proposed PoCs**
 
