@@ -66,14 +66,14 @@
 14. **History page**
     - Show device behavior history (e.g. past 7 days or 30 days)
 
+---
+
+## Aspirational
+
 15. **AI chatbot**
     - Users can ask what an alert means and what action to take to keep their network safe
     - Build a reference/dictionary of alert types to feed the AI
     - Add a chat box to the dashboard
-
----
-
-## Aspirational
 
 16. **Notification when abnormal behavior is detected**
 
