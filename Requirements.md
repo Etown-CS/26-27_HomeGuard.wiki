@@ -79,6 +79,8 @@
 
 17. **Turn the model into a supervised model, or add a supervised layer on top of the system**
 
+---
+
 
 ### Dashboard
-<img width="2386" height="1491" alt="CS421-4 2" src="https://github.com/user-attachments/assets/b9e9957a-5424-4ba0-93ff-5d72ecf5915c" />
+<img src="https://github.com/user-attachments/assets/ad068eb3-e527-4d2d-931d-12f06170cae2" />
