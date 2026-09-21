@@ -21,7 +21,7 @@
 ## Page 3: Device Page
 + Description
 
-## Page 4: Recent Alert Page
+## Page 4: Report Page
 + Description
 
 ## Page 5: Dashboard Page
