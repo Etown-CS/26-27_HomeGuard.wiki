@@ -8,9 +8,8 @@
 ---
 
 # Finalized Design
-+ Tool Used
-+ Font
-+ Colour
++ Figma
++ Colour 
 
 ## Page 1: Sign Up
 <img alt="Screenshot 2026-09-21 at 10 51 26 AM" src="https://github.com/user-attachments/assets/6cfb66d9-d723-45c4-93e3-6bf4c5e3527b" />
@@ -35,7 +34,7 @@
 ## Page 5: Dashboard Page
 <img alt="Screenshot 2026-09-21 at 10 49 30 AM" src="https://github.com/user-attachments/assets/c6e0be40-d787-4c91-aaa6-209298ea49f9" />
 
-+ The dashboard is the main home screen users land on after logging in. It opens with a personalized greeting using the user's name and a reassuring status message letting them know their network is online and protected. Three summary cards across the top give an at-a-glance overview of the most important information, how many devices are being monitored, how many active alerts need attention, and the overall network status. Below that the page is split into two panels. The left panel shows a condensed list of connected devices with their current status badges so users can quickly see if anything has been flagged. The right panel shows recent alerts with a short description of each event and its severity badge. Both panels have links to view the full devices and alerts pages respectively. The dashboard is designed to answer the two most important questions a user has the moment they open the app, is everything okay, and if not, what needs my attention right now.
++ The dashboard is the main home screen users land on after logging in. It opens with a personalized greeting using the user's name and a reassuring status message letting them know their network is online and protected. Three summary cards across the top give an overview of the most important information, how many devices are being monitored, how many active alerts need attention, and the overall network status. Below that the page is split into two panels. The left panel shows a condensed list of connected devices with their current status badges so users can quickly see if anything has been flagged. The right panel shows recent alerts with a short description of each event and its severity badge. Both panels have links to view the full devices and alerts pages respectively. The dashboard is designed to answer the two most important questions a user has the moment they open the app, is everything okay, and if not, what needs my attention right now.
 
 ---
 
