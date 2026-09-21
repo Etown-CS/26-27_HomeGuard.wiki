@@ -13,18 +13,27 @@
 + Colour
 
 ## Page 1: Sign Up
+<img alt="Screenshot 2026-09-21 at 10 51 26 AM" src="https://github.com/user-attachments/assets/6cfb66d9-d723-45c4-93e3-6bf4c5e3527b" />
+
 + Description
 
 ## Page 2: Log In
+<img alt="Screenshot 2026-09-21 at 10 50 56 AM" src="https://github.com/user-attachments/assets/e96fbc3f-6114-4cbd-a4b7-ef9ef8a1c335" />
+
 + Description
 
 ## Page 3: Device Page
-+ Description
+<img alt="Screenshot 2026-09-21 at 10 49 54 AM" src="https://github.com/user-attachments/assets/49765463-3bff-4745-9d27-095df8037a4a" />
 
++ Description
 ## Page 4: Report Page
+<img alt="Screenshot 2026-09-21 at 10 50 07 AM" src="https://github.com/user-attachments/assets/ea247a6f-da6a-45f5-95b0-0b81be036f99" />
+
 + Description
 
 ## Page 5: Dashboard Page
+<img alt="Screenshot 2026-09-21 at 10 49 30 AM" src="https://github.com/user-attachments/assets/c6e0be40-d787-4c91-aaa6-209298ea49f9" />
+
 + Description
 
 ---
