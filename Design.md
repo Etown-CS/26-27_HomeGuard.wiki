@@ -51,7 +51,3 @@
 ## How a user navigates HomeGuard after discovering a flagged device
 
 + The user opens HomeGuard and lands on the dashboard. The three summary cards immediately show that there are 2 active alerts and that the entrance camera has a red flagged badge in the devices panel. The user clicks on the Alerts tab in the top navigation bar and is taken to the alerts page. The entrance camera alert appears at the top of the list with a red flagged badge, a timestamp, and a plain-language description of what happened. The user clicks on the alert and the right side detail panel opens, showing the destination IP address, protocol, time first observed, and a recommended action. The user reads the recommendation and clicks either Pause device or Mark as safe depending on whether they recognize the activity. At any point they can click Devices in the top navigation bar to pull up the full device list and investigate further, or return to the dashboard to check the updated network status. 
-
----
-
-# Usability Review
